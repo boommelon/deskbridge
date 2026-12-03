@@ -1,0 +1,4 @@
+#!/bin/sh
+# Runs deskbridge from this checkout (install.sh links it into ~/.local/bin).
+ROOT=$(dirname "$(dirname "$(readlink -f "$0")")")
+PYTHONPATH="$ROOT${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m deskbridge "$@"
